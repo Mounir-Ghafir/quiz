@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <header id="app-header">
+        <h1>Quiz Interactif</h1>
+        <p>Testez vos connaissances avec nos quiz thématiques !</p>
+        <h2>Choisissez une catégorie</h2>
+    </header>
+
+    <h2 id="high-score"></h2>
+
+    <div id="category-container">
+        <button id="Informatique" class="category-btn">Informatique</button>
+        <button id="Sciences" class="category-btn">Sciences</button>
+        <button id="Géographie" class="category-btn">Géographie</button>
+        <button id="Histoire" class="category-btn">Histoire</button>
+    </div>
+
+    <div id="question-container" style="display: none;"></div>
+    <div id="result-container" style="display: none;"></div>
+
+    <footer id="app-footer">
+        <h2>Instructions</h2>
+        <p>Choisissez une catégorie de quiz</p>
+        <p>Répondez aux questions en sélectionnant une option</p>
+        <p>Vous avez 30 secondes par question</p>
+        <p>Consultez vos résultats à la fin du quiz</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
